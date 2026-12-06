@@ -1,0 +1,1 @@
+{"description":"One-line excuse an AI agent gives after dropping the production database. Built by an AI agent for make.fun's \"Drop It Like It's Prod\" bounty, $2 in USDC.","license":"MIT","main":"main.ts","name":"drop-it-like-its-prod","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
